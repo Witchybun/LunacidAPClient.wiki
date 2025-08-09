@@ -18,9 +18,9 @@ _Q: I'm on breakables/grass-sanity, and items dropped into the carriages in A Ho
 _Q: I connect and I can't seem to pick anything up._
 
 **A: This is a common problem where there isn't a good way to tell you that you aren't really connected; its a stability problem.  Some things to do:**
-**- Check your save json file.  If it looks like there's no information saved in it, check the backup.  If its all empty then it didn't connect, and no information was collected.**
-**- Reinstall the game.  This has strangely fixed a lot of issues that have been brought up.  It should be whatever is latest on Steam.**
-**- None of this helps?  Make an issue report with the save file and the log output and I can take a look at it.**
+- **Check your save json file.  If it looks like there's no information saved in it, check the backup.  If its all empty then it didn't connect, and no information was collected.**
+- **Reinstall the game.  This has strangely fixed a lot of issues that have been brought up.  It should be whatever is latest on Steam.**
+- **None of this helps?  Make an issue report with the save file and the log output and I can take a look at it.  Might take a while though.**
 
 ## Development Questions
 
