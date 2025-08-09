@@ -1,8 +1,3 @@
-Lunacid Archipelago Wiki
+# **Lunacid Archipelago Wiki**
 
-
-Setup
-
-FAQ
-
-Location Guide
+idk what to put here lmao
