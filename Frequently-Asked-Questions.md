@@ -15,7 +15,18 @@ _Q: I'm on breakables/grass-sanity, and items dropped into the carriages in A Ho
 
 **A: Stand on the carriage and hit them.**
 
+_Q: I connect and I can't seem to pick anything up._
+
+**A: This is a common problem where there isn't a good way to tell you that you aren't really connected; its a stability problem.  Some things to do:**
+**- Check your save json file.  If it looks like there's no information saved in it, check the backup.  If its all empty then it didn't connect, and no information was collected.**
+**- Reinstall the game.  This has strangely fixed a lot of issues that have been brought up.  It should be whatever is latest on Steam.**
+**- None of this helps?  Make an issue report with the save file and the log output and I can take a look at it.**
+
 ## Development Questions
+
+_Q: Will this eventually be merged into main so its on the website?_
+
+**A: No.  I have qualms about merging into main, its just more of a headache than a benefit, and obfuscates the fact that the client isn't friendly to making YAML files more approachable to generate (right now, its "by hand").  It makes it harder to setup a game, and I would like to have a built-in randomizer outside of AP one day, but its not in the cards right now.**
 
 _Q: Why aren't you on the main archipelago server?_
 
